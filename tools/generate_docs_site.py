@@ -4,8 +4,9 @@ import json
 from pathlib import Path
 from datetime import datetime
 
-metadata = json.loads(Path("C:/tmp/function_metadata.json").read_text(encoding="utf-8"))
-docs_dir = Path(r"C:\Users\danie\Dropbox\Github\Mathjs\docs-site")
+base = Path(__file__).resolve().parents[1]
+metadata = json.loads((base / "_site" / "function_metadata.json").read_text(encoding="utf-8"))
+docs_dir = base / "docs-site"
 docs_dir.mkdir(exist_ok=True)
 (docs_dir / "functions").mkdir(exist_ok=True)
 
@@ -125,7 +126,7 @@ for cat in sorted(categories.keys()):
 index_html += f"""</div>
 
 <footer>
-  <p>Generated {datetime.now().strftime("%Y-%m-%d")} · <a href="https://github.com/danielsimonjr/mathjs">GitHub</a> · <a href="https://mathjs.org">mathjs.org</a></p>
+  <p>Generated {datetime.now().strftime("%Y-%m-%d")} · <a href="https://github.com/danielsimonjr/mathjs">GitHub</a> · <a href="https://mathjs.org">mathjs.org</a> · <a href="https://buymeacoffee.com/danielsimonjr" target="_blank" rel="noopener">Buy me a coffee</a></p>
 </footer>
 </div>
 

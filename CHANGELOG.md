@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+### Added
+
+- The function reference homepage has a Buy me a coffee link in the footer.
+
+### Fixed
+
+- The site generators read and write files in the current checkout.
+
 ## [15.2.2] - 2026-08-12
 
 ### Security
