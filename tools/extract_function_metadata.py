@@ -4,7 +4,7 @@ import re
 import json
 from pathlib import Path
 
-base = Path(r"C:\Users\danie\Dropbox\Github\Mathjs")
+base = Path(__file__).resolve().parents[1]
 
 # Collect all function implementation files
 function_files = []
@@ -127,7 +127,9 @@ for rel_path, js_file in function_files:
 functions.sort(key=lambda f: (f["category"], f["name"]))
 
 # Save full JSON
-Path("C:/tmp/function_metadata.json").write_text(
+metadata_file = base / "_site" / "function_metadata.json"
+metadata_file.parent.mkdir(exist_ok=True)
+metadata_file.write_text(
     json.dumps(functions, indent=2), encoding="utf-8"
 )
 
