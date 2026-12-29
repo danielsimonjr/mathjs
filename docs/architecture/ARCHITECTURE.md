@@ -268,7 +268,7 @@ The math.js instance exposes:
 - **Event system**: `math.on`, `math.off`, `math.emit`
 - **Error types**: `ArgumentsError`, `DimensionError`, `IndexError`
 - **Expression namespace**: `math.expression.transform`, `math.expression.mathWithTransform`
-- **All math functions** dynamically added: 444+ user-facing functions from 545 factory functions
+- **All math functions** dynamically added: 444+ user-facing functions from 578 factory functions
 
 ### Lazy Loading
 
@@ -733,7 +733,7 @@ dist/                   # Primary output (tsup)
 ├── index.js            # Full library (ESM)
 ├── index.cjs           # Full library (CommonJS)
 ├── number.js           # Number-only (ESM)
-├── factoriesAny.js     # All 545 factory functions
+├── factoriesAny.js     # All 578 factory functions
 └── factoriesNumber.js  # Number-only factories
 
 lib/                     # Secondary formats (gulp)

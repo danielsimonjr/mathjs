@@ -1,3 +1,4 @@
+> Archived 2026-12-28: completed (evidence: commits 14228941f applied every fix; 584eb3d8b removed the sprint files this review targeted).
 # Implementation Plan Review - Issues Found
 
 ## Critical Issues

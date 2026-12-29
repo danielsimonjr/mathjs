@@ -38,4 +38,4 @@ Math.js can be used in the browser, in node.js and in any JavaScript engine. Ins
   - **[Full Function Reference (444+ functions)](https://danielsimonjr.github.io/mathjs/)** - Online API reference with types, parameters, and examples
 - [Custom bundling](custom_bundling.md)
 - [Command Line Interface](command_line_interface.md)
-- [History](../HISTORY.md)
+- [History](migration/HISTORY.md)

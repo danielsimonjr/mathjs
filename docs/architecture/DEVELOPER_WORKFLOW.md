@@ -86,7 +86,7 @@ dist/                    # Primary output (tsup)
 ├── index.cjs           # Full library (CommonJS)
 ├── number.js           # Number-only (ESM)
 ├── number.cjs          # Number-only (CommonJS)
-├── factoriesAny.js     # All 545 factories
+├── factoriesAny.js     # All 578 factories
 └── factoriesNumber.js  # 300+ number-only factories
 
 lib/                     # Secondary formats (gulp)
