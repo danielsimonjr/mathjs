@@ -126,7 +126,7 @@ Key architectural constants:
 
 | Component | Approximate Count |
 |-----------|-------------------|
-| Factory functions | 545 |
+| Factory functions | 578 |
 | AST node types | 16 |
 | Type classes | 15 |
 | Matrix algorithms | 15 |
@@ -167,7 +167,7 @@ src/
 └── version.js               # Version string
 
 dist/                        # Built distribution files (main output)
-├── factoriesAny.js          # All 545 factory functions (~1.3 MB)
+├── factoriesAny.js          # All 578 factory functions (~1.3 MB)
 ├── factoriesNumber.js       # Number-only factories (~660 KB)
 ├── index.js                 # Main entry point
 └── number.js                # Number-only entry point
@@ -216,7 +216,7 @@ test/
 - **Webpack** - Creates browser bundle
 
 **Primary outputs** (in `dist/`):
-- `dist/factoriesAny.js` - All 545 factory functions (~1.3 MB)
+- `dist/factoriesAny.js` - All 578 factory functions (~1.3 MB)
 - `dist/factoriesNumber.js` - Number-only factories (~660 KB)
 - `dist/index.js` - Main entry point (~1.3 MB)
 - `dist/number.js` - Lightweight number-only version (~1.4 MB)
@@ -284,7 +284,7 @@ Functions support multiple type signatures via `typed-function`:
 
 ### Function Categories
 
-The 545 factory functions (444+ user-facing) are organized into 21 categories:
+The 578 factory functions (444+ user-facing) are organized into 21 categories:
 
 | Category | Count | Key Functions |
 |----------|-------|---------------|
@@ -425,7 +425,7 @@ npm run lint
 ### Key Dependencies
 
 **Runtime** (notably):
-- `@danielsimonjr/typed-function` (v5.0.0-alpha.1) - Type dispatch system (used by ~545 factory functions)
+- `@danielsimonjr/typed-function` (v5.0.0-alpha.1) - Type dispatch system (used by nearly all function factories)
 - `decimal.js`, `complex.js`, `fraction.js` - Number type implementations
 
 **Build tools**:

@@ -463,7 +463,7 @@ class Chain<T> {
   add(y: any): Chain<T>
   multiply(y: any): Chain<T>
   sqrt(): Chain<T>
-  // ... 545+ methods (one per factory function)
+  // ... 578+ methods (one per factory function)
 
   // Extraction
   done(): T

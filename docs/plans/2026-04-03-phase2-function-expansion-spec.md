@@ -1,7 +1,7 @@
 # Phase 2: Function Expansion — 47 Functions (Hybrid Strategy)
 
 **Date:** 2026-04-03
-**Status:** In Progress
+**Status:** Phase 2 complete — all 47 functions below shipped (done, 558c27590). The Phase 3 deferred list is partly shipped; open items are marked and kept.
 **Depends on:** Phase 1 (36 functions, complete, 7087 tests passing)
 
 ## Goal
@@ -18,68 +18,68 @@ Each domain gets a **CS Engineer** (Sonnet agent) that implements functions + te
 
 ## Agent Assignments
 
-### A1: Number Theory (5 functions)
-- `fibonacci(n)` — nth Fibonacci number via matrix exponentiation O(log n)
-- `primeFactors(n)` — trial division + Pollard's rho for large n
-- `nextPrime(n)` — Miller-Rabin probabilistic primality
-- `divisors(n)` — all divisors from prime factorization
-- `eulerPhi(n)` — Euler's totient from prime factorization
+### A1: Number Theory (5 functions) — done, 558c27590
+- ~~`fibonacci(n)` — nth Fibonacci number via matrix exponentiation O(log n)~~ (done, 558c27590)
+- ~~`primeFactors(n)` — trial division + Pollard's rho for large n~~ (done, 558c27590)
+- ~~`nextPrime(n)` — Miller-Rabin probabilistic primality~~ (done, 558c27590)
+- ~~`divisors(n)` — all divisors from prime factorization~~ (done, 558c27590)
+- ~~`eulerPhi(n)` — Euler's totient from prime factorization~~ (done, 558c27590)
 
-### A2: Special Functions (5 functions)
-- `lambertW(x)` — Halley's iteration, W0 branch (x >= -1/e)
-- `ellipticK(m)` — complete elliptic integral K(m), arithmetic-geometric mean
-- `ellipticE(m)` — complete elliptic integral E(m), AGM variant
-- `expIntegralEi(x)` — exponential integral, series + continued fraction
-- `legendreP(n, x)` — Legendre polynomial via Bonnet recurrence
+### A2: Special Functions (5 functions) — done, 558c27590
+- ~~`lambertW(x)` — Halley's iteration, W0 branch (x >= -1/e)~~ (done, 558c27590)
+- ~~`ellipticK(m)` — complete elliptic integral K(m), arithmetic-geometric mean~~ (done, 558c27590)
+- ~~`ellipticE(m)` — complete elliptic integral E(m), AGM variant~~ (done, 558c27590)
+- ~~`expIntegralEi(x)` — exponential integral, series + continued fraction~~ (done, 558c27590)
+- ~~`legendreP(n, x)` — Legendre polynomial via Bonnet recurrence~~ (done, 558c27590)
 
-### A3: Signal Processing (6 functions)
-- `convolve(a, b)` — discrete linear convolution
-- `correlate(a, b)` — cross-correlation via convolution
-- `windowFunction(n, type)` — Hamming, Hanning, Blackman, Kaiser windows
-- `lowpassFilter(signal, cutoff, sampleRate)` — Butterworth IIR
-- `highpassFilter(signal, cutoff, sampleRate)` — Butterworth IIR
-- `bandpassFilter(signal, low, high, sampleRate)` — Butterworth IIR
+### A3: Signal Processing (6 functions) — done, 558c27590
+- ~~`convolve(a, b)` — discrete linear convolution~~ (done, 558c27590)
+- ~~`correlate(a, b)` — cross-correlation via convolution~~ (done, 558c27590)
+- ~~`windowFunction(n, type)` — Hamming, Hanning, Blackman, Kaiser windows~~ (done, 558c27590)
+- ~~`lowpassFilter(signal, cutoff, sampleRate)` — Butterworth IIR~~ (done, 558c27590)
+- ~~`highpassFilter(signal, cutoff, sampleRate)` — Butterworth IIR~~ (done, 558c27590)
+- ~~`bandpassFilter(signal, low, high, sampleRate)` — Butterworth IIR~~ (done, 558c27590)
 
-### A4: Graph Theory (6 functions)
-- `adjacencyMatrix(edges, n)` — edge list to matrix
-- `shortestPath(graph, start, end)` — Dijkstra's algorithm
-- `connectedComponents(graph)` — BFS/DFS component labeling
-- `minimumSpanningTree(graph)` — Kruskal's with union-find
-- `topologicalSort(graph)` — Kahn's algorithm
-- `stronglyConnectedComponents(graph)` — Tarjan's algorithm
+### A4: Graph Theory (6 functions) — done, 558c27590
+- ~~`adjacencyMatrix(edges, n)` — edge list to matrix~~ (done, 558c27590)
+- ~~`shortestPath(graph, start, end)` — Dijkstra's algorithm~~ (done, 558c27590)
+- ~~`connectedComponents(graph)` — BFS/DFS component labeling~~ (done, 558c27590)
+- ~~`minimumSpanningTree(graph)` — Kruskal's with union-find~~ (done, 558c27590)
+- ~~`topologicalSort(graph)` — Kahn's algorithm~~ (done, 558c27590)
+- ~~`stronglyConnectedComponents(graph)` — Tarjan's algorithm~~ (done, 558c27590)
 
-### A5: Geometry (6 functions)
-- `manhattanDistance(a, b)` — L1 distance
-- `chebyshevDistance(a, b)` — L-infinity distance
-- `minkowskiDistance(a, b, p)` — Lp distance
-- `area(vertices)` — shoelace formula for polygons
-- `convexHull(points)` — Graham scan or Andrew's monotone chain
-- `coordinateTransform(point, from, to)` — cartesian/polar/spherical/cylindrical
+### A5: Geometry (6 functions) — done, 558c27590
+- ~~`manhattanDistance(a, b)` — L1 distance~~ (done, 558c27590)
+- ~~`chebyshevDistance(a, b)` — L-infinity distance~~ (done, 558c27590)
+- ~~`minkowskiDistance(a, b, p)` — Lp distance~~ (done, 558c27590)
+- ~~`area(vertices)` — shoelace formula for polygons~~ (done, 558c27590)
+- ~~`convexHull(points)` — Graham scan or Andrew's monotone chain~~ (done, 558c27590)
+- ~~`coordinateTransform(point, from, to)` — cartesian/polar/spherical/cylindrical~~ (done, 558c27590)
 
-### A6: Interpolation & Fitting (6 functions)
-- `polyfit(x, y, degree)` — Vandermonde least squares
-- `cspline(x, y)` — natural cubic spline returning evaluator
-- `bezierCurve(controlPoints, t)` — De Casteljau's algorithm
-- `expfit(x, y)` — fit y = a*exp(b*x) via log-linear regression
-- `powerfit(x, y)` — fit y = a*x^b via log-log regression
-- `logfit(x, y)` — fit y = a + b*ln(x) via substitution
+### A6: Interpolation & Fitting (6 functions) — done, 558c27590
+- ~~`polyfit(x, y, degree)` — Vandermonde least squares~~ (done, 558c27590)
+- ~~`cspline(x, y)` — natural cubic spline returning evaluator~~ (done, 558c27590)
+- ~~`bezierCurve(controlPoints, t)` — De Casteljau's algorithm~~ (done, 558c27590)
+- ~~`expfit(x, y)` — fit y = a*exp(b*x) via log-linear regression~~ (done, 558c27590)
+- ~~`powerfit(x, y)` — fit y = a*x^b via log-log regression~~ (done, 558c27590)
+- ~~`logfit(x, y)` — fit y = a + b*ln(x) via substitution~~ (done, 558c27590)
 
-### A7: Statistics + Symbolic (7 functions)
-- `exponentialDist(lambda)` — pdf, cdf, icdf for exponential distribution
-- `weibullDist(k, lambda)` — pdf, cdf for Weibull distribution
-- `histogram(data, bins)` — frequency counts and bin edges
-- `studentTTest(sample1, sample2)` — two-sample t-test with p-value
-- `coefficientList(expr, var)` — extract polynomial coefficients from expression
-- `expand(expr)` — expand products/powers in algebraic expression
-- `apart(expr, var)` — partial fraction decomposition
+### A7: Statistics + Symbolic (7 functions) — done, 558c27590
+- ~~`exponentialDist(lambda)` — pdf, cdf, icdf for exponential distribution~~ (done, 558c27590)
+- ~~`weibullDist(k, lambda)` — pdf, cdf for Weibull distribution~~ (done, 558c27590)
+- ~~`histogram(data, bins)` — frequency counts and bin edges~~ (done, 558c27590)
+- ~~`studentTTest(sample1, sample2)` — two-sample t-test with p-value~~ (done, 558c27590)
+- ~~`coefficientList(expr, var)` — extract polynomial coefficients from expression~~ (done, 558c27590)
+- ~~`expand(expr)` — expand products/powers in algebraic expression~~ (done, 558c27590)
+- ~~`apart(expr, var)` — partial fraction decomposition~~ (done, 558c27590)
 
-### A8: Optimization + Transforms (6 functions)
-- `gradient(f, x)` — numerical gradient via central differences
-- `hessian(f, x)` — numerical Hessian matrix
-- `loess(x, y, span)` — locally weighted regression
-- `fourier(signal)` — continuous Fourier transform (numeric, wraps fft)
-- `invFourier(spectrum)` — inverse Fourier transform (wraps ifft)
-- `residue(num, den)` — partial fraction residues of rational function
+### A8: Optimization + Transforms (6 functions) — done, 558c27590
+- ~~`gradient(f, x)` — numerical gradient via central differences~~ (done, 558c27590)
+- ~~`hessian(f, x)` — numerical Hessian matrix~~ (done, 558c27590)
+- ~~`loess(x, y, span)` — locally weighted regression~~ (done, 558c27590)
+- ~~`fourier(signal)` — continuous Fourier transform (numeric, wraps fft)~~ (done, 558c27590)
+- ~~`invFourier(spectrum)` — inverse Fourier transform (wraps ifft)~~ (done, 558c27590)
+- ~~`residue(num, den)` — partial fraction residues of rational function~~ (done, 558c27590)
 
 ## File Pattern (same as Phase 1)
 
@@ -96,8 +96,10 @@ Registration: `src/factoriesAny.js` + `src/expression/embeddedDocs/embeddedDocs.
 
 ## Phase 3 (Deferred — 29 COMPLEX functions)
 
-Symbolic CAS: integrate, limit, series, factor, dsolve
-Optimization: minimize, maximize, linearProgram, constrainedOptimize
-Advanced stats: anova, logisticRegression, PCA
-Exotic special: airyAi, airyBi, hankelH1, padeApproximant, bspline
-Other: arcLength, volume, ndsolve, invLaplace, spectrogram, powerSpectralDensity, pageRank, betweennessCentrality
+Shipped items are struck; open items are kept. Shipped items landed in 15.5.0 (done, 979528225).
+
+Symbolic CAS: ~~integrate~~ ~~limit~~ ~~series~~ ~~factor~~ (done, 979528225); open: `dsolve` (first-order symbolic ODE exists as `odeGeneral`, done, beebfd2d7)
+Optimization: ~~minimize~~ ~~maximize~~ ~~linearProgram~~ (shipped as `linprog`) (done, 979528225); open: `constrainedOptimize`
+Advanced stats: ~~anova~~ ~~PCA~~ (shipped as `principalComponentAnalysis`) (done, 979528225); open: `logisticRegression`
+Exotic special: ~~padeApproximant~~ ~~bspline~~ (done, 979528225); open: `airyAi`, `airyBi`, `hankelH1`
+Other: ~~invLaplace~~ (shipped as `inverseLaplaceTransform`) ~~spectrogram~~ ~~powerSpectralDensity~~ (shipped as `periodogram`) (done, 979528225); open: `arcLength`, `volume`, `ndsolve`, `pageRank`, `betweennessCentrality`

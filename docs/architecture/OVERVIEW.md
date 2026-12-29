@@ -108,7 +108,7 @@ Fifteen data type classes with consistent interfaces:
 
 ### 3. Function Library (`src/function/`)
 
-545 factory functions implementing 444+ user-facing functions organized into 21 categories:
+578 factory functions implementing 444+ user-facing functions organized into 21 categories:
 
 | Category | Examples | Count |
 |----------|----------|-------|
@@ -147,7 +147,7 @@ A complete expression language with:
 ## Library Variants
 
 ### Full Library (`factoriesAny.js`)
-- 545 factory functions (444+ user-facing)
+- 578 factory functions (444+ user-facing)
 - All data types
 - Complete functionality
 - ~500KB minified

@@ -1,3 +1,4 @@
+> Archived 2026-12-28: completed (evidence: commits 558c27590, 979528225, beebfd2d7 — all 42 tasks shipped; renames: nthPrime→prime, factorInteger→primeFactors, linearProgram→linprog, quadraticProgram→quadprog, partialFractions→apart, powerSpectralDensity→periodogram).
 # Mathematical Function Expansion — Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking. Deploy teams of Sonnet agents for parallel implementation, with Opus review gates between phases.

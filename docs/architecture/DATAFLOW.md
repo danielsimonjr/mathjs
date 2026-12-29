@@ -193,7 +193,7 @@ When `create()` is called, the following sequence occurs:
 │     │    // Error types                                                    │ │
 │     │    ArgumentsError, DimensionError, IndexError,                       │ │
 │     │                                                                       │ │
-│     │    // All math functions (545 factories, 444+ user-facing)           │ │
+│     │    // All math functions (578 factories, 444+ user-facing)           │ │
 │     │    add, subtract, multiply, divide, ...                              │ │
 │     │    sin, cos, tan, ...                                                │ │
 │     │    matrix, det, inv, ...                                             │ │
@@ -711,7 +711,7 @@ Chain Object Structure:
 │    toString(): math.format(value)                                           │
 │    toJSON(): { mathjs: 'Chain', value: value }                              │
 │                                                                              │
-│    // Proxy methods for all 545+ factory functions                          │
+│    // Proxy methods for all 578+ factory functions                          │
 │    add(...args): new Chain(math.add(value, ...args))                        │
 │    subtract(...args): new Chain(math.subtract(value, ...args))              │
 │    multiply(...args): new Chain(math.multiply(value, ...args))              │
