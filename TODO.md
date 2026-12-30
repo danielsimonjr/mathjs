@@ -5,3 +5,5 @@
   - Struck/revised open parts of `docs/plans/2026-04-03-phase2-function-expansion-spec.md` and `docs/plans/2026-04-03-mathematical-function-expansion-roadmap.md` (37 open rows kept).
   - Added `docs/README.md` and `tools/README.md`; fixed `docs/index.md` History link; factory count 545 → 578 in `CLAUDE.md`, 5 architecture docs, `docs/core/extension.md`.
   - No source, test, CI, package, or LICENSE changes. No CHANGELOG entry (sweep instruction forbids it).
+
+- [x] Refresh the calculator lockfile for the Axios security update.

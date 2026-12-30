@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Update the calculator lockfile to Axios 1.23.0 for the local development server check in `wait-on`.
+
 ### Added
 
 - The function reference homepage has a Buy me a coffee link in the footer.
