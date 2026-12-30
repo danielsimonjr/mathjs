@@ -42,6 +42,8 @@ Math.js can be used in both node.js and in the browser.
 Install this fork using [npm](https://www.npmjs.com/package/@danielsimonjr/mathjs):
 
     npm install @danielsimonjr/mathjs
+    # or
+    bun add @danielsimonjr/mathjs
 
 This is a fork. `npm install mathjs` installs [upstream's package](https://www.npmjs.com/package/mathjs)
 instead, which does not carry this fork's changes.
