@@ -65,7 +65,7 @@
     "eslint-plugin-promise": "6.6.0",
     "expect-type": "1.2.2",
     "fancy-log": "2.0.0",
-    "glob": "^15.0.0",
+    "glob": "^15.0.14",
     "gulp": "5.0.1",
     "gulp-babel": "8.0.0",
     "gulp-typescript": "^6.0.0-alpha.1",
